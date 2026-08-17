@@ -1,0 +1,8 @@
+# The bundle's entire substance: insert this package (bare name — it is a
+# profile dependency after `dsh plugin --profile web add`, so the name
+# resolves through the profile's node_modules).
+- insert:
+    - id: anti-rot
+      name: dsh-plugin-anti-rot
+      config:
+        maxLines: 15

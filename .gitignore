@@ -1,0 +1,4 @@
+# Dev-only links to a built checkout's packages so tsc/tsc-likes and tsx
+# resolve @deepseek-ai/* from this out-of-tree directory. Not part of the
+# installable package.
+node_modules/

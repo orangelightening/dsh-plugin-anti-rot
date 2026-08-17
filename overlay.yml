@@ -1,0 +1,9 @@
+# Scratch-form overlay: mount the raw TypeScript plugin for one boot.
+#   pnpm dsh web --patch testing/dsh-plugin-anti-rot/overlay.yml
+# The absolute path is required — a patch contributes configuration only and
+# never changes the directory the loader resolves module paths from.
+- insert:
+    - id: anti-rot
+      name: '/home/peter/development/deepseek-harness/testing/dsh-plugin-anti-rot/src/index.ts'
+      config:
+        maxLines: 15

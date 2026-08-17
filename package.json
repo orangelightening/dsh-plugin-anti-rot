@@ -1,0 +1,18 @@
+{
+  "name": "dsh-plugin-anti-rot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "dsh plugin: compresses verbose tool error payloads (drops stack frames, caps message lines) on the tools/post-execute waterfall before they reach model context.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": ["lib", "cordis.patch.yml"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
