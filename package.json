@@ -4,6 +4,14 @@
   "private": true,
   "type": "module",
   "description": "dsh plugin: compresses verbose tool error payloads (drops stack frames, caps message lines) on the tools/post-execute waterfall before they reach model context.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "agent-harness",
+    "context-rot"
+  ],
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": ["lib", "cordis.patch.yml"],
