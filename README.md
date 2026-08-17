@@ -1,8 +1,12 @@
 # dsh-plugin-anti-rot
 
-A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that
-compresses verbose tool **error** payloads before they reach model context and
-the session log. A failed call's text is reduced to its first `maxLines` message
+A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin
+developed to remove a common source of **context rot** in long-running agent
+sessions: verbose tool error payloads piling up in the context window. When a
+child process dies mid-traceback, its raw stack dump would otherwise spend the
+whole error — often dozens of noise lines — against the session's context
+budget, and repeated failures compound over hours of work. This plugin
+compresses those payloads before they reach model context and the session log. A failed call's text is reduced to its first `maxLines` message
 lines, indented `at …` stack-frame lines are dropped, and an elision marker names
 what was removed:
 
