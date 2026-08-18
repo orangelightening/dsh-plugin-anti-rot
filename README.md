@@ -74,4 +74,4 @@ npx tsc -p tsconfig.json                             # strict typecheck
 
 ## License
 
-[MIT](./LICENSE) © DeepSeek
+[MIT](./LICENSE) © Orangelightening
